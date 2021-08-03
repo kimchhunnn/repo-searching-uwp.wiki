@@ -67,3 +67,8 @@ Debug.WriteLine("Hello world"); / /How to print
 => Open Immediate Window to see the output 
 Debug -> Window -> Immediate or Crtl + Alt + i
 ```
+
+Repository search response sample in string
+```
+string jsonSample = "{\"total_count\": 1, \"incomplete_results\": false, \"items\": [{\"full_name\": \"hackudown/Hackudown\", \"html_url\": \"https://github.com/hackudown/Hackudown\", \"description\": \"123123123123123123123123\", \"stargazers_count\": 0, \"language\": \"JavaScript\"}]}";
+```
