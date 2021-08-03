@@ -54,3 +54,16 @@ TextBox Resources
   <SolidColorBrush x:Key="TextControlBackgroundPointerOver" Color="Transparent"/>
 </TextBox.Resources>
 ```
+
+Debug (print)
+```
+using System.Diagnostics; // Import System.Diagnostics
+
+
+Debug.WriteLine("Hello world"); / /How to print
+
+=> Run the app
+
+=> Open Immediate Window to see the output 
+Debug -> Window -> Immediate or Crtl + Alt + i
+```
