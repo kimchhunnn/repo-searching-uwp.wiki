@@ -139,3 +139,6 @@ Lists are used more often in C# than arrays are, but there are some instances wh
 
 Let’s conclude the list vs array. Inserting parts in the middle of the list is exhausting since arrays are contiguous in memory. Lists allow straightforward insertion into lists. An array is a method of organizing data in a memory device. A list is a data structure that supports several operations. An array is a collection of homogenous parts, while a list consists of heterogeneous elements. Array memory is static and continuous. List memory is dynamic and random. Users don’t need to confine track of next memory with arrays. With lists, a user has to track of next location.
 ```
+
+Return value from async function
+[https://stackoverflow.com/a/6045445](https://stackoverflow.com/a/6045445)
