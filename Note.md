@@ -119,3 +119,16 @@ Send HttpRequest
                 httpResponseBody = "Error: " + ex.HResult.ToString("X") + " Message: " + ex.Message;
             }
 ```
+
+C# Naming convention
+Ref: [C# Naming Convention](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
+```
+public class Result
+    {
+        [JsonProperty("total_count")] // Add JsonProperty Class to define TotalCount proptery in JSON format
+        public int TotalCount { get; set; } // follow naming convention (PascalCase)
+
+        [JsonProperty("items")]
+        public Repo[] Items { get; set; }
+    }
+```
