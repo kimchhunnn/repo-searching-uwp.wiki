@@ -141,7 +141,12 @@ Let’s conclude the list vs array. Inserting parts in the middle of the list is
 ```
 
 Return value from async function
+
 [https://stackoverflow.com/a/6045445](https://stackoverflow.com/a/6045445)
+
+
+
+x:bind vs Binding
 
 [x:bind vs Binding](https://sodocumentation.net/uwp/topic/6412/binding-vs-x-bind)
 I used binding in ListView in MainPage because I didn't create a Repo object in ViewModel thus using Binding is flexible to Repo type source.
