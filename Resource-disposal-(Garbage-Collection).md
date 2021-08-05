@@ -110,6 +110,10 @@ public class DisposeExample
 ```
 
 Implementation
+Disposed
+![Disposed](https://user-images.githubusercontent.com/76899805/128345854-999ba2d8-423d-4351-9445-6b66a1263637.png)
+Undisposed
+![Undisposed](https://user-images.githubusercontent.com/76899805/128345862-80781407-a012-48d4-b413-6acf78ac06d9.png)
 
 References:
 - [Garbage Collection](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/)
