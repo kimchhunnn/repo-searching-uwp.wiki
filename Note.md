@@ -150,3 +150,10 @@ x:bind vs Binding
 
 [x:bind vs Binding](https://sodocumentation.net/uwp/topic/6412/binding-vs-x-bind)
 I used binding in ListView in MainPage because I didn't create a Repo object in ViewModel thus using Binding is flexible to Repo type source.
+
+Static class
+- Why use static classes and static members?
+Static classes are used as containers for static members. Static methods and static properties are the most-used members of a static class. All static members are called directly using the class name. Static methods do a specific job and are called directly using a type name, rather than the instance of a type.
+
+Garbage collection
+- https://github.com/kimchhunnn/repo-searching-uwp/wiki/Resource-disposal-(Garbage-Collection)
