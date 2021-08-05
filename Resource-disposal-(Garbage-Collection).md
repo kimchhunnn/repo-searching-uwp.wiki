@@ -115,7 +115,7 @@ Disposed
 Undisposed
 ![Undisposed](https://user-images.githubusercontent.com/76899805/128345862-80781407-a012-48d4-b413-6acf78ac06d9.png)
 
-=> Garbage Collection does the job automatically.
+=> By referring to the above images, you may notice a red marker that indicates a Garbage collection took action. Thus, I think Garbage Collection does the job automatically.
 
 References:
 - [Garbage Collection](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/)
