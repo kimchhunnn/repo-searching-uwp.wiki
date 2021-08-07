@@ -44,3 +44,6 @@ Warning 2
 - Code: NU1201
 - Description: Project repo-searching-uwp is not compatible with net5.0 (.NETCoreApp,Version=v5.0). Project repo-searching-uwp supports: uap10.0.18362 (UAP,Version=v10.0.18362)	TestProject2	C:\Users\chhun\Documents\GitHub\TestProject2\TestProject2.csproj	1	
 
+
+How to add unit testing to existing project
+[MSTest](https://docs.microsoft.com/en-us/visualstudio/test/getting-started-with-unit-testing?view=vs-2019&tabs=mstest)
