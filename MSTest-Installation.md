@@ -1,6 +1,18 @@
 Installation guide
 [https://docs.microsoft.com/en-us/visualstudio/test/create-a-unit-test-project?view=vs-2019](https://docs.microsoft.com/en-us/visualstudio/test/create-a-unit-test-project?view=vs-2019)
 
+Test Cases
+- [x] Instantiate Repo
+- [x] Instantiate Result
+- [x] Instantiate Errors
+- [x] Instantiate ErrorResponse
+- [x] TestSuccessResponseHttpGetRequest
+- [x] TestFailedResponseHttpGetRequest
+- [x] TestValidKeywordSingleRepoSearchRepo
+- [x] TestValidKeywordMultipleRepoSearchRepo
+- [x] TestInvalidKeywordMultipleRepoSearchRepo
+- [x] TestValidKeywordEmptyRepoSearchRepo
+
 #### Installed with v3
 Warning 1
 - Severity: Warning
